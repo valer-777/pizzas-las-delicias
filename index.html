@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d71920">
+  <meta name="description" content="Pizza La Delicia: pizzas recién horneadas, promociones y delivery en Lima.">
+  <title>Pizza La Delicia | Orgullosos de ser peruanos</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <a class="brand" href="#inicio" aria-label="Pizza La Delicia, inicio">
+      <img src="las%20imagenes/logo.jpeg" alt="Pizza La Delicia, orgullosos de ser peruanos">
+    </a>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#menu">Menú</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#promociones">Promociones</a>
+      <a href="#contacto">Contacto</a>
+      <a href="#delivery">Delivery</a>
+    </nav>
+    <a class="header-order" href="#pedido"><span aria-hidden="true">🛒</span> Mi pedido</a>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Pizza La Delicia <span>·</span> Orgullosos de ser peruanos</p>
+        <h1 id="hero-title">El sabor que reúne <em>momentos</em></h1>
+        <p class="hero-description">Disfruta nuestras deliciosas pizzas hechas con ingredientes de calidad y el auténtico sabor de siempre.</p>
+        <a class="button button-red" href="#menu">Pide ahora <span aria-hidden="true">→</span></a>
+        <p class="hero-rating"><span aria-label="5 de 5 estrellas">★★★★★</span> Hechas al momento, para compartir</p>
+      </div>
+      <div class="hero-art" aria-label="Pizzas recién horneadas">
+        <span class="hero-sticker">Recién<br>horneada</span>
+        <img class="hero-pizza hero-pizza-back" src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Pizza familiar con ingredientes frescos">
+        <img class="hero-pizza hero-pizza-front" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Pizza recién horneada con queso y pepperoni">
+        <span class="hero-caption">La favorita de todos</span>
+      </div>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu" aria-labelledby="menu-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Recién salidas del horno</p>
+          <h2 id="menu-title">Nuestro menú</h2>
+        </div>
+        <p>Elige tu favorita y empieza tu pedido.</p>
+      </div>
+      <div class="menu-grid">
+        <article class="pizza-card">
+          <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Pizza pepperoni">
+          <div class="card-copy">
+            <p class="card-kicker">La clásica</p>
+            <h3>Pepperoni</h3>
+            <p>Queso mozzarella, salsa de tomate y pepperoni.</p>
+            <div class="card-bottom"><strong>Desde S/ 32.00</strong><a href="#pedido" aria-label="Pedir pizza Pepperoni">Pedir <span aria-hidden="true">→</span></a></div>
+          </div>
+        </article>
+        <article class="pizza-card">
+          <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Pizza americana">
+          <div class="card-copy">
+            <p class="card-kicker">La más pedida</p>
+            <h3>Americana</h3>
+            <p>Jamón, salchicha, mozzarella y nuestra salsa especial.</p>
+            <div class="card-bottom"><strong>Desde S/ 34.00</strong><a href="#pedido" aria-label="Pedir pizza Americana">Pedir <span aria-hidden="true">→</span></a></div>
+          </div>
+        </article>
+        <article class="pizza-card">
+          <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Pizza vegetariana con champiñones y pimientos">
+          <div class="card-copy">
+            <p class="card-kicker">Huerta fresca</p>
+            <h3>Vegetariana</h3>
+            <p>Champiñones, pimientos, aceitunas y mucho queso.</p>
+            <div class="card-bottom"><strong>Desde S/ 30.00</strong><a href="#pedido" aria-label="Pedir pizza Vegetariana">Pedir <span aria-hidden="true">→</span></a></div>
+          </div>
+        </article>
+        <article class="pizza-card">
+          <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Pizza especial La Delicia">
+          <div class="card-copy">
+            <p class="card-kicker">Para compartir</p>
+            <h3>La Delicia</h3>
+            <p>Una combinación especial de nuestros mejores ingredientes.</p>
+            <div class="card-bottom"><strong>Desde S/ 38.00</strong><a href="#pedido" aria-label="Pedir pizza La Delicia">Pedir <span aria-hidden="true">→</span></a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="promo-section" id="promociones" aria-labelledby="promo-title">
+      <div class="section-wrap">
+        <div class="section-heading promo-heading">
+          <div>
+            <p class="eyebrow">Combos para compartir</p>
+            <h2 id="promo-title">Promociones</h2>
+          </div>
+          <p>Ofertas para disfrutar una pizza rica en familia o con amigos.</p>
+        </div>
+        <div class="deal-grid" aria-label="Promociones disponibles">
+        <article class="deal-card">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="">
+          <div><h3>Combo familiar</h3><p>Dos pizzas familiares para compartir.</p><strong>S/ 54.00</strong><a href="#pedido">Pedir combo →</a></div>
+        </article>
+        <article class="deal-card">
+          <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="">
+          <div><h3>Dos personales</h3><p>Dos pizzas personales a tu elección.</p><strong>S/ 28.00</strong><a href="#pedido">Pedir combo →</a></div>
+        </article>
+        <article class="deal-card">
+          <img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="">
+          <div><h3>Pizza + gaseosa</h3><p>Pizza mediana con una gaseosa personal.</p><strong>S/ 20.00</strong><a href="#pedido">Pedir combo →</a></div>
+        </article>
+        <article class="deal-card">
+          <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="">
+          <div><h3>Personal hawaiana</h3><p>Una pizza personal y una bebida.</p><strong>S/ 15.50</strong><a href="#pedido">Pedir combo →</a></div>
+        </article>
+        <article class="deal-card">
+          <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="">
+          <div><h3>Personal vegetariana</h3><p>Pizza personal vegetariana para ti.</p><strong>S/ 15.50</strong><a href="#pedido">Pedir combo →</a></div>
+        </article>
+        <article class="deal-card">
+          <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="">
+          <div><h3>Americana + bebida</h3><p>Pizza americana con gaseosa personal.</p><strong>S/ 22.00</strong><a href="#pedido">Pedir combo →</a></div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section section-wrap" id="nosotros" aria-labelledby="about-title">
+      <div class="about-logo">
+        <img src="las%20imagenes/logo.jpeg" alt="Logotipo de Pizza La Delicia">
+      </div>
+      <div class="about-copy">
+        <p class="eyebrow">Nuestra historia</p>
+        <h2 id="about-title">Más que una pizza, un momento especial.</h2>
+        <p>Somos Pizza La Delicia, una pizzería popular en Lima. Nuestro origen está ligado a la tradición de las pizzerías locales: pizzas familiares a precios accesibles, hechas para compartir y disfrutar en el barrio.</p>
+        <a class="text-link" href="#contacto">Conócenos <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="contact-section section-wrap" id="contacto" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <p class="eyebrow">Estamos para ayudarte</p>
+        <h2 id="contact-title">Contáctanos</h2>
+        <p>¿Tienes una consulta sobre tu pedido? Escríbenos o visítanos.</p>
+        <ul class="contact-list">
+          <li><span aria-hidden="true">⌖</span><span> Asociación de Vivienda Los Nardos Mz.E Lt.2A, Callao 07036,<br>Lima, Perú</span></li>
+          <li><span aria-hidden="true">☎</span><a href="tel:+51(01)7771448">01 123 4567</a></li>
+          <li><span aria-hidden="true">◷</span><span>Todos los días<br>12:00 p. m. – 11:00 p. m.</span></li>
+        </ul>
+      </div>
+      <div class="contact-card">
+        <span class="contact-icon" aria-hidden="true">✉</span>
+        <h3>¿En qué podemos ayudarte?</h3>
+        <p>Escríbenos y nuestro equipo se pondrá en contacto contigo.</p>
+        <a class="button button-red" href="mailto:hola@pizzaladelicia.pe">Escríbenos <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <section class="order-section section-wrap" id="pedido" aria-labelledby="order-title">
+      <div class="section-heading order-heading">
+        <div>
+          <p class="eyebrow">Paso 1 · Elige tu pizza</p>
+          <h2 id="order-title">Arma tu pedido</h2>
+        </div>
+        <p>Selecciona el sabor y tamaño que más te guste.</p>
+      </div>
+      <form class="order-form" action="mailto:hola@pizzaladelicia.pe" method="post" enctype="text/plain">
+      <div class="order-grid">
+        <div class="order-card">
+          <label class="field-label" for="flavor">Sabor de pizza</label>
+          <select id="flavor" name="sabor" required>
+            <option value="" selected disabled>Selecciona una pizza</option>
+            <option>Pepperoni</option>
+            <option>Americana</option>
+            <option>Vegetariana</option>
+            <option>La Delicia</option>
+            <option>Promo: 2 pizzas familiares</option>
+          </select>
+          <fieldset>
+            <legend>Elige el tamaño</legend>
+            <label class="choice-row"><input type="radio" name="tamano" value="personal"><span><strong>Personal</strong><small>6 porciones · S/ 32</small></span></label>
+            <label class="choice-row"><input type="radio" name="tamano" value="familiar" checked><span><strong>Familiar</strong><small>8 porciones · S/ 45</small></span></label>
+            <label class="choice-row"><input type="radio" name="tamano" value="extra-grande"><span><strong>Extra grande</strong><small>12 porciones · S/ 55</small></span></label>
+          </fieldset>
+          <label class="field-label quantity-label" for="quantity">Cantidad</label>
+          <input id="quantity" name="cantidad" type="number" min="1" value="1">
+          <a class="button button-red button-wide" href="#delivery">Continuar a entrega <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="delivery-card" id="delivery">
+          <p class="eyebrow">Paso 2 · ¿Cómo la recibes?</p>
+          <h2>Elige tu entrega</h2>
+          <p>Te llevamos el sabor o pasa a recogerlo.</p>
+          <div class="delivery-options">
+            <label class="delivery-option"><input type="radio" name="entrega" value="delivery" checked><span class="delivery-emoji" aria-hidden="true">🛵</span><strong>Delivery a domicilio</strong><small>Recíbela recién horneada en tu puerta.</small></label>
+            <label class="delivery-option"><input type="radio" name="entrega" value="recojo"><span class="delivery-emoji" aria-hidden="true">🏠</span><strong>Recojo en local</strong><small>Preparamos tu pedido para que lo recojas.</small></label>
+          </div>
+          <a class="button button-red button-wide" href="#confirmacion">Continuar al pago <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="confirm-card" id="confirmacion">
+        <div>
+          <p class="eyebrow">Paso 3 · Último paso</p>
+          <h2>Confirma tu pedido</h2>
+          <p>Al confirmar, nuestro equipo se comunicará contigo para coordinar el pago y la entrega.</p>
+        </div>
+        <div class="confirm-fields">
+          <label for="customer-name">Tu nombre</label>
+          <input id="customer-name" name="nombre" type="text" placeholder="¿Cómo te llamas?" required>
+          <label for="customer-phone">Teléfono de contacto</label>
+          <input id="customer-phone" name="telefono" type="tel" placeholder="999 999 999" required>
+          <label for="customer-address">Dirección (si elegiste delivery)</label>
+          <input id="customer-address" name="direccion" type="text" placeholder="Calle, número y distrito">
+          <button class="button button-red button-wide" type="submit">Confirmar pedido <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#inicio">Pizza La Delicia</a>
+    <p>Más que una pizza, un momento especial.</p>
+    <a class="back-to-top" href="#inicio">Volver arriba ↑</a>
+    <small>© 2025 Pizza La Delicia. Todos los derechos reservados.</small>
+  </footer>
+</body>
+</html>
